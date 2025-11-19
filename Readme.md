@@ -200,7 +200,7 @@ USE appdb;
 
 ```
 ```
-SHOW TABLES;
+SHOW TABLES;    or SHOW DATABASES;
 ```
 
 Should show:
