@@ -134,7 +134,7 @@ sudo apt install python3-full python3-pip pkg-config python3-dev default-libmysq
 ## 2. Clone repository and move to app_server folder
 
 ```
-git clone https://github.com/kushall1845/Vcube_App.git
+git clone https://github.com/pathakotasanthoshreddy/Vcube_App
 cd Vcube_App/app_server
 ```
 
